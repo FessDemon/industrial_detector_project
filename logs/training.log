@@ -1,0 +1,439 @@
+18:24:05 [INFO] Логирование инициализировано, seed зафиксирован
+18:24:11 [INFO] Запуск полного пайплайна
+18:24:11 [INFO] Сырые данные: {'train': 'OK', 'val': 'OK', 'test_normal': 'OK', 'test_anomaly': 'OK'}
+18:24:11 [INFO] Шаг 1: Разбиение на клипы
+18:24:11 [INFO] Обработка train
+18:24:11 [INFO] Найдено 43 синхронизированных пар
+18:24:16 [INFO] 25.mp4: создано 23 клипов
+18:24:17 [INFO] 25.mp4: 23 клипов
+18:24:24 [INFO] 38.mp4: создано 23 клипов
+18:24:24 [INFO] 38.mp4: 23 клипов
+18:24:34 [INFO] 12.mp4: создано 23 клипов
+18:24:35 [INFO] 12.mp4: 23 клипов
+18:24:44 [INFO] 17.mp4: создано 23 клипов
+18:24:44 [INFO] 17.mp4: 23 клипов
+18:24:54 [INFO] 14.mp4: создано 23 клипов
+18:24:54 [INFO] 14.mp4: 23 клипов
+18:25:01 [INFO] 30.mp4: создано 23 клипов
+18:25:02 [INFO] 30.mp4: 23 клипов
+18:25:06 [INFO] 01.mp4: создано 18 клипов
+18:25:06 [INFO] 01.mp4: 18 клипов
+18:25:14 [INFO] 28.mp4: создано 23 клипов
+18:25:14 [INFO] 28.mp4: 23 клипов
+18:25:18 [INFO] 04.mp4: создано 18 клипов
+18:25:19 [INFO] 04.mp4: 18 клипов
+18:25:27 [INFO] 39.mp4: создано 23 клипов
+18:25:27 [INFO] 39.mp4: 23 клипов
+18:25:33 [INFO] 42.mp4: создано 23 клипов
+18:25:34 [INFO] 42.mp4: 23 клипов
+18:25:38 [INFO] 07.mp4: создано 18 клипов
+18:25:38 [INFO] 07.mp4: 18 клипов
+18:25:48 [INFO] 11.mp4: создано 23 клипов
+18:25:48 [INFO] 11.mp4: 23 клипов
+18:25:52 [INFO] 03.mp4: создано 18 клипов
+18:25:52 [INFO] 03.mp4: 18 клипов
+18:26:00 [INFO] 33.mp4: создано 23 клипов
+18:26:00 [INFO] 33.mp4: 23 клипов
+18:26:08 [INFO] 26.mp4: создано 23 клипов
+18:26:08 [INFO] 26.mp4: 23 клипов
+18:26:20 [INFO] 13.mp4: создано 23 клипов
+18:26:20 [INFO] 13.mp4: 23 клипов
+18:26:28 [INFO] 29.mp4: создано 23 клипов
+18:26:28 [INFO] 29.mp4: 23 клипов
+18:26:35 [INFO] 40.mp4: создано 23 клипов
+18:26:35 [INFO] 40.mp4: 23 клипов
+18:26:44 [INFO] 16.mp4: создано 23 клипов
+18:26:45 [INFO] 16.mp4: 23 клипов
+18:26:51 [INFO] 37.mp4: создано 23 клипов
+18:26:51 [INFO] 37.mp4: 23 клипов
+18:26:57 [INFO] 35.mp4: создано 23 клипов
+18:26:57 [INFO] 35.mp4: 23 клипов
+18:27:06 [INFO] 19.mp4: создано 23 клипов
+18:27:06 [INFO] 19.mp4: 23 клипов
+18:27:10 [INFO] 06.mp4: создано 18 клипов
+18:27:10 [INFO] 06.mp4: 18 клипов
+18:27:18 [INFO] 31.mp4: создано 23 клипов
+18:27:18 [INFO] 31.mp4: 23 клипов
+18:27:23 [INFO] 34.mp4: создано 23 клипов
+18:27:24 [INFO] 34.mp4: 23 клипов
+18:27:30 [INFO] 36.mp4: создано 23 клипов
+18:27:31 [INFO] 36.mp4: 23 клипов
+18:27:37 [INFO] 41.mp4: создано 23 клипов
+18:27:38 [INFO] 41.mp4: 23 клипов
+18:27:42 [INFO] 05.mp4: создано 18 клипов
+18:27:42 [INFO] 05.mp4: 18 клипов
+18:27:47 [INFO] 20.mp4: создано 23 клипов
+18:27:47 [INFO] 20.mp4: 23 клипов
+18:27:54 [INFO] 32.mp4: создано 23 клипов
+18:27:55 [INFO] 32.mp4: 23 клипов
+18:27:59 [INFO] 02.mp4: создано 18 клипов
+18:27:59 [INFO] 02.mp4: 18 клипов
+18:28:09 [INFO] 10.mp4: создано 23 клипов
+18:28:09 [INFO] 10.mp4: 23 клипов
+18:28:13 [INFO] 09.mp4: создано 18 клипов
+18:28:13 [INFO] 09.mp4: 18 клипов
+18:28:23 [INFO] 15.mp4: создано 23 клипов
+18:28:23 [INFO] 15.mp4: 23 клипов
+18:28:28 [INFO] 18.mp4: создано 23 клипов
+18:28:29 [INFO] 18.mp4: 23 клипов
+18:28:35 [INFO] 43.mp4: создано 23 клипов
+18:28:35 [INFO] 43.mp4: 23 клипов
+18:28:39 [INFO] 08.mp4: создано 18 клипов
+18:28:39 [INFO] 08.mp4: 18 клипов
+18:28:44 [INFO] 24.mp4: создано 23 клипов
+18:28:44 [INFO] 24.mp4: 23 клипов
+18:28:50 [INFO] 23.mp4: создано 23 клипов
+18:28:50 [INFO] 23.mp4: 23 клипов
+18:28:55 [INFO] 22.mp4: создано 23 клипов
+18:28:56 [INFO] 22.mp4: 23 клипов
+18:29:02 [INFO] 27.mp4: создано 23 клипов
+18:29:02 [INFO] 27.mp4: 23 клипов
+18:29:11 [INFO] 21.mp4: создано 23 клипов
+18:29:12 [INFO] 21.mp4: 23 клипов
+18:29:12 [INFO] train: всего 944 клипов
+18:29:12 [INFO] Обработка val
+18:29:12 [INFO] Найдено 25 синхронизированных пар
+18:29:18 [INFO] 25.mp4: создано 23 клипов
+18:29:18 [INFO] 25.mp4: 23 клипов
+18:29:23 [INFO] 12.mp4: создано 23 клипов
+18:29:23 [INFO] 12.mp4: 23 клипов
+18:29:31 [INFO] 17.mp4: создано 22 клипов
+18:29:31 [INFO] 17.mp4: 22 клипов
+18:29:36 [INFO] 14.mp4: создано 23 клипов
+18:29:36 [INFO] 14.mp4: 23 клипов
+18:29:40 [INFO] 01.mp4: создано 18 клипов
+18:29:41 [INFO] 01.mp4: 18 клипов
+18:29:44 [INFO] 04.mp4: создано 18 клипов
+18:29:44 [INFO] 04.mp4: 18 клипов
+18:29:54 [INFO] 07.mp4: создано 23 клипов
+18:29:55 [INFO] 07.mp4: 23 клипов
+18:30:02 [INFO] 11.mp4: создано 23 клипов
+18:30:02 [INFO] 11.mp4: 23 клипов
+18:30:05 [INFO] 03.mp4: создано 18 клипов
+18:30:06 [INFO] 03.mp4: 18 клипов
+18:30:09 [INFO] 13.mp4: создано 23 клипов
+18:30:09 [INFO] 13.mp4: 23 клипов
+18:30:16 [INFO] 16.mp4: создано 23 клипов
+18:30:16 [INFO] 16.mp4: 23 клипов
+18:30:23 [INFO] 19.mp4: создано 23 клипов
+18:30:23 [INFO] 19.mp4: 23 клипов
+18:30:33 [INFO] 06.mp4: создано 23 клипов
+18:30:34 [INFO] 06.mp4: 23 клипов
+18:30:37 [INFO] 05.mp4: создано 18 клипов
+18:30:37 [INFO] 05.mp4: 18 клипов
+18:30:46 [INFO] 20.mp4: создано 23 клипов
+18:30:46 [INFO] 20.mp4: 23 клипов
+18:30:49 [INFO] 02.mp4: создано 18 клипов
+18:30:50 [INFO] 02.mp4: 18 клипов
+18:31:00 [INFO] 10.mp4: создано 23 клипов
+18:31:00 [INFO] 10.mp4: 23 клипов
+18:31:10 [INFO] 09.mp4: создано 23 клипов
+18:31:10 [INFO] 09.mp4: 23 клипов
+18:31:14 [INFO] 15.mp4: создано 23 клипов
+18:31:14 [INFO] 15.mp4: 23 клипов
+18:31:22 [INFO] 18.mp4: создано 23 клипов
+18:31:22 [INFO] 18.mp4: 23 клипов
+18:31:32 [INFO] 08.mp4: создано 23 клипов
+18:31:33 [INFO] 08.mp4: 23 клипов
+18:31:39 [INFO] 24.mp4: создано 23 клипов
+18:31:40 [INFO] 24.mp4: 23 клипов
+18:31:46 [INFO] 23.mp4: создано 24 клипов
+18:31:47 [INFO] 23.mp4: 24 клипов
+18:31:57 [INFO] 22.mp4: создано 23 клипов
+18:31:57 [INFO] 22.mp4: 23 клипов
+18:32:04 [INFO] 21.mp4: создано 23 клипов
+18:32:04 [INFO] 21.mp4: 23 клипов
+18:32:04 [INFO] val: всего 550 клипов
+18:32:04 [INFO] Обработка test_normal
+18:32:04 [INFO] Найдено 20 синхронизированных пар
+18:32:08 [INFO] 12.mp4: создано 18 клипов
+18:32:08 [INFO] 12.mp4: 18 клипов
+18:32:18 [INFO] 17.mp4: создано 23 клипов
+18:32:18 [INFO] 17.mp4: 23 клипов
+18:32:21 [INFO] 14.mp4: создано 18 клипов
+18:32:21 [INFO] 14.mp4: 18 клипов
+18:32:24 [INFO] 01.mp4: создано 18 клипов
+18:32:25 [INFO] 01.mp4: 18 клипов
+18:32:28 [INFO] 04.mp4: создано 23 клипов
+18:32:29 [INFO] 04.mp4: 23 клипов
+18:32:38 [INFO] 07.mp4: создано 23 клипов
+18:32:39 [INFO] 07.mp4: 23 клипов
+18:32:45 [INFO] 11.mp4: создано 23 клипов
+18:32:45 [INFO] 11.mp4: 23 клипов
+18:32:49 [INFO] 03.mp4: создано 23 клипов
+18:32:50 [INFO] 03.mp4: 23 клипов
+18:32:58 [INFO] 13.mp4: создано 24 клипов
+18:32:58 [INFO] 13.mp4: 24 клипов
+18:33:01 [INFO] 16.mp4: создано 18 клипов
+18:33:02 [INFO] 16.mp4: 18 клипов
+18:33:11 [INFO] 19.mp4: создано 23 клипов
+18:33:12 [INFO] 19.mp4: 23 клипов
+18:33:15 [INFO] 06.mp4: создано 23 клипов
+18:33:16 [INFO] 06.mp4: 23 клипов
+18:33:24 [INFO] 05.mp4: создано 23 клипов
+18:33:24 [INFO] 05.mp4: 23 клипов
+18:33:34 [INFO] 20.mp4: создано 23 клипов
+18:33:34 [INFO] 20.mp4: 23 клипов
+18:33:44 [INFO] 02.mp4: создано 23 клипов
+18:33:44 [INFO] 02.mp4: 23 клипов
+18:33:52 [INFO] 10.mp4: создано 22 клипов
+18:33:52 [INFO] 10.mp4: 22 клипов
+18:34:00 [INFO] 09.mp4: создано 24 клипов
+18:34:00 [INFO] 09.mp4: 24 клипов
+18:34:03 [INFO] 15.mp4: создано 18 клипов
+18:34:03 [INFO] 15.mp4: 18 клипов
+18:34:13 [INFO] 18.mp4: создано 23 клипов
+18:34:13 [INFO] 18.mp4: 23 клипов
+18:34:22 [INFO] 08.mp4: создано 23 клипов
+18:34:22 [INFO] 08.mp4: 23 клипов
+18:34:22 [INFO] test_normal: всего 436 клипов
+18:34:22 [INFO] Обработка test_anomaly
+18:34:22 [INFO] Найдено 5 синхронизированных пар
+18:34:26 [INFO] no_helmet_02.mp4: создано 23 клипов
+18:34:26 [INFO] no_helmet_02.mp4: 23 клипов
+18:34:30 [INFO] no_helmet_03.mp4: создано 18 клипов
+18:34:30 [INFO] no_helmet_03.mp4: 18 клипов
+18:34:37 [INFO] fire.mp4: создано 21 клипов
+18:34:37 [INFO] fire.mp4: 21 клипов
+18:34:47 [INFO] smoking.mp4: создано 23 клипов
+18:34:47 [INFO] smoking.mp4: 23 клипов
+18:34:57 [INFO] no_helmet_01.mp4: создано 23 клипов
+18:34:58 [INFO] no_helmet_01.mp4: 23 клипов
+18:34:58 [INFO] test_anomaly: всего 108 клипов
+18:34:58 [INFO] Шаг 2: Извлечение признаков (с аугментациями для train)
+18:34:59 [INFO] HTTP Request: GET https://huggingface.co/api/models/MCG-NJU/videomae-base "HTTP/1.1 200 OK"
+18:34:59 [INFO] HTTP Request: GET https://huggingface.co/api/models/MIT/ast-finetuned-audioset-10-10-0.4593 "HTTP/1.1 200 OK"
+18:34:59 [INFO] HTTP Request: HEAD https://huggingface.co/MCG-NJU/videomae-base/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+18:34:59 [WARNING] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+18:34:59 [INFO] HTTP Request: HEAD https://huggingface.co/MCG-NJU/videomae-base/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+18:34:59 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MCG-NJU/videomae-base/dc740ceda42fce44faed2ea03c6d447db72f6af9/preprocessor_config.json "HTTP/1.1 200 OK"
+18:35:00 [INFO] HTTP Request: HEAD https://huggingface.co/MCG-NJU/videomae-base/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+18:35:00 [INFO] HTTP Request: HEAD https://huggingface.co/MCG-NJU/videomae-base/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+18:35:00 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MCG-NJU/videomae-base/dc740ceda42fce44faed2ea03c6d447db72f6af9/preprocessor_config.json "HTTP/1.1 200 OK"
+18:35:00 [INFO] HTTP Request: HEAD https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+18:35:00 [INFO] HTTP Request: HEAD https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+18:35:01 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MIT/ast-finetuned-audioset-10-10-0.4593/f826b80d28226b62986cc218e5cec390b1096902/preprocessor_config.json "HTTP/1.1 200 OK"
+18:35:01 [INFO] HTTP Request: HEAD https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+18:35:01 [INFO] HTTP Request: HEAD https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593/resolve/main/preprocessor_config.json "HTTP/1.1 307 Temporary Redirect"
+18:35:01 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MIT/ast-finetuned-audioset-10-10-0.4593/f826b80d28226b62986cc218e5cec390b1096902/preprocessor_config.json "HTTP/1.1 200 OK"
+18:35:01 [INFO] HTTP Request: HEAD https://huggingface.co/MCG-NJU/videomae-base/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+18:35:01 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MCG-NJU/videomae-base/dc740ceda42fce44faed2ea03c6d447db72f6af9/config.json "HTTP/1.1 200 OK"
+18:35:02 [INFO] HTTP Request: HEAD https://huggingface.co/MCG-NJU/videomae-base/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+18:35:05 [INFO] HTTP Request: HEAD https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+18:35:05 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/MIT/ast-finetuned-audioset-10-10-0.4593/f826b80d28226b62986cc218e5cec390b1096902/config.json "HTTP/1.1 200 OK"
+18:35:05 [INFO] HTTP Request: HEAD https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+18:35:06 [INFO] Бэкбоны загружены
+18:35:06 [INFO] Извлечение фичей для train: 944 клипов
+18:35:13 [INFO] train: обработано 10/944
+18:35:20 [INFO] train: обработано 20/944
+18:35:28 [INFO] train: обработано 30/944
+18:35:35 [INFO] train: обработано 40/944
+18:35:42 [INFO] train: обработано 50/944
+18:35:49 [INFO] train: обработано 60/944
+18:35:56 [INFO] train: обработано 70/944
+18:36:03 [INFO] train: обработано 80/944
+18:36:10 [INFO] train: обработано 90/944
+18:36:17 [INFO] train: обработано 100/944
+18:36:23 [INFO] train: обработано 110/944
+18:36:30 [INFO] train: обработано 120/944
+18:36:38 [INFO] train: обработано 130/944
+18:36:45 [INFO] train: обработано 140/944
+18:36:52 [INFO] train: обработано 150/944
+18:36:58 [INFO] train: обработано 160/944
+18:37:06 [INFO] train: обработано 170/944
+18:37:13 [INFO] train: обработано 180/944
+18:37:20 [INFO] train: обработано 190/944
+18:37:27 [INFO] train: обработано 200/944
+18:37:34 [INFO] train: обработано 210/944
+18:37:41 [INFO] train: обработано 220/944
+18:37:49 [INFO] train: обработано 230/944
+18:37:56 [INFO] train: обработано 240/944
+18:38:03 [INFO] train: обработано 250/944
+18:38:10 [INFO] train: обработано 260/944
+18:38:18 [INFO] train: обработано 270/944
+18:38:25 [INFO] train: обработано 280/944
+18:38:32 [INFO] train: обработано 290/944
+18:38:39 [INFO] train: обработано 300/944
+18:38:46 [INFO] train: обработано 310/944
+18:38:53 [INFO] train: обработано 320/944
+18:39:01 [INFO] train: обработано 330/944
+18:39:07 [INFO] train: обработано 340/944
+18:39:15 [INFO] train: обработано 350/944
+18:39:22 [INFO] train: обработано 360/944
+18:39:29 [INFO] train: обработано 370/944
+18:39:36 [INFO] train: обработано 380/944
+18:39:43 [INFO] train: обработано 390/944
+18:39:51 [INFO] train: обработано 400/944
+18:39:58 [INFO] train: обработано 410/944
+18:40:05 [INFO] train: обработано 420/944
+18:40:13 [INFO] train: обработано 430/944
+18:40:20 [INFO] train: обработано 440/944
+18:40:27 [INFO] train: обработано 450/944
+18:40:34 [INFO] train: обработано 460/944
+18:40:41 [INFO] train: обработано 470/944
+18:40:49 [INFO] train: обработано 480/944
+18:40:57 [INFO] train: обработано 490/944
+18:41:03 [INFO] train: обработано 500/944
+18:41:11 [INFO] train: обработано 510/944
+18:41:18 [INFO] train: обработано 520/944
+18:41:25 [INFO] train: обработано 530/944
+18:41:32 [INFO] train: обработано 540/944
+18:41:40 [INFO] train: обработано 550/944
+18:41:47 [INFO] train: обработано 560/944
+18:41:54 [INFO] train: обработано 570/944
+18:42:01 [INFO] train: обработано 580/944
+18:42:08 [INFO] train: обработано 590/944
+18:42:16 [INFO] train: обработано 600/944
+18:42:23 [INFO] train: обработано 610/944
+18:42:30 [INFO] train: обработано 620/944
+18:42:36 [INFO] train: обработано 630/944
+18:42:43 [INFO] train: обработано 640/944
+18:42:51 [INFO] train: обработано 650/944
+18:42:58 [INFO] train: обработано 660/944
+18:43:06 [INFO] train: обработано 670/944
+18:43:13 [INFO] train: обработано 680/944
+18:43:20 [INFO] train: обработано 690/944
+18:43:27 [INFO] train: обработано 700/944
+18:43:34 [INFO] train: обработано 710/944
+18:43:42 [INFO] train: обработано 720/944
+18:43:49 [INFO] train: обработано 730/944
+18:43:57 [INFO] train: обработано 740/944
+18:44:04 [INFO] train: обработано 750/944
+18:44:11 [INFO] train: обработано 760/944
+18:44:18 [INFO] train: обработано 770/944
+18:44:25 [INFO] train: обработано 780/944
+18:44:32 [INFO] train: обработано 790/944
+18:44:39 [INFO] train: обработано 800/944
+18:44:46 [INFO] train: обработано 810/944
+18:44:54 [INFO] train: обработано 820/944
+18:45:00 [INFO] train: обработано 830/944
+18:45:07 [INFO] train: обработано 840/944
+18:45:14 [INFO] train: обработано 850/944
+18:45:21 [INFO] train: обработано 860/944
+18:45:28 [INFO] train: обработано 870/944
+18:45:35 [INFO] train: обработано 880/944
+18:45:42 [INFO] train: обработано 890/944
+18:45:50 [INFO] train: обработано 900/944
+18:45:57 [INFO] train: обработано 910/944
+18:46:04 [INFO] train: обработано 920/944
+18:46:11 [INFO] train: обработано 930/944
+18:46:18 [INFO] train: обработано 940/944
+18:46:21 [INFO] train: извлечено 3776 фичей
+18:46:21 [INFO] Извлечение фичей для val: 550 клипов
+18:46:22 [INFO] val: обработано 10/550
+18:46:24 [INFO] val: обработано 20/550
+18:46:25 [INFO] val: обработано 30/550
+18:46:27 [INFO] val: обработано 40/550
+18:46:28 [INFO] val: обработано 50/550
+18:46:30 [INFO] val: обработано 60/550
+18:46:31 [INFO] val: обработано 70/550
+18:46:33 [INFO] val: обработано 80/550
+18:46:34 [INFO] val: обработано 90/550
+18:46:36 [INFO] val: обработано 100/550
+18:46:37 [INFO] val: обработано 110/550
+18:46:39 [INFO] val: обработано 120/550
+18:46:40 [INFO] val: обработано 130/550
+18:46:42 [INFO] val: обработано 140/550
+18:46:44 [INFO] val: обработано 150/550
+18:46:45 [INFO] val: обработано 160/550
+18:46:46 [INFO] val: обработано 170/550
+18:46:48 [INFO] val: обработано 180/550
+18:46:49 [INFO] val: обработано 190/550
+18:46:51 [INFO] val: обработано 200/550
+18:46:52 [INFO] val: обработано 210/550
+18:46:54 [INFO] val: обработано 220/550
+18:46:55 [INFO] val: обработано 230/550
+18:46:57 [INFO] val: обработано 240/550
+18:46:58 [INFO] val: обработано 250/550
+18:47:00 [INFO] val: обработано 260/550
+18:47:02 [INFO] val: обработано 270/550
+18:47:03 [INFO] val: обработано 280/550
+18:47:05 [INFO] val: обработано 290/550
+18:47:06 [INFO] val: обработано 300/550
+18:47:08 [INFO] val: обработано 310/550
+18:47:09 [INFO] val: обработано 320/550
+18:47:11 [INFO] val: обработано 330/550
+18:47:12 [INFO] val: обработано 340/550
+18:47:14 [INFO] val: обработано 350/550
+18:47:15 [INFO] val: обработано 360/550
+18:47:17 [INFO] val: обработано 370/550
+18:47:18 [INFO] val: обработано 380/550
+18:47:20 [INFO] val: обработано 390/550
+18:47:21 [INFO] val: обработано 400/550
+18:47:23 [INFO] val: обработано 410/550
+18:47:24 [INFO] val: обработано 420/550
+18:47:26 [INFO] val: обработано 430/550
+18:47:27 [INFO] val: обработано 440/550
+18:47:29 [INFO] val: обработано 450/550
+18:47:30 [INFO] val: обработано 460/550
+18:47:32 [INFO] val: обработано 470/550
+18:47:33 [INFO] val: обработано 480/550
+18:47:35 [INFO] val: обработано 490/550
+18:47:37 [INFO] val: обработано 500/550
+18:47:38 [INFO] val: обработано 510/550
+18:47:40 [INFO] val: обработано 520/550
+18:47:41 [INFO] val: обработано 530/550
+18:47:43 [INFO] val: обработано 540/550
+18:47:44 [INFO] val: обработано 550/550
+18:47:44 [INFO] val: извлечено 550 фичей
+18:47:44 [INFO] Извлечение фичей для test_normal: 436 клипов
+18:47:46 [INFO] test_normal: обработано 10/436
+18:47:47 [INFO] test_normal: обработано 20/436
+18:47:49 [INFO] test_normal: обработано 30/436
+18:47:50 [INFO] test_normal: обработано 40/436
+18:47:52 [INFO] test_normal: обработано 50/436
+18:47:53 [INFO] test_normal: обработано 60/436
+18:47:55 [INFO] test_normal: обработано 70/436
+18:47:56 [INFO] test_normal: обработано 80/436
+18:47:58 [INFO] test_normal: обработано 90/436
+18:47:59 [INFO] test_normal: обработано 100/436
+18:48:01 [INFO] test_normal: обработано 110/436
+18:48:02 [INFO] test_normal: обработано 120/436
+18:48:04 [INFO] test_normal: обработано 130/436
+18:48:05 [INFO] test_normal: обработано 140/436
+18:48:07 [INFO] test_normal: обработано 150/436
+18:48:08 [INFO] test_normal: обработано 160/436
+18:48:10 [INFO] test_normal: обработано 170/436
+18:48:11 [INFO] test_normal: обработано 180/436
+18:48:13 [INFO] test_normal: обработано 190/436
+18:48:14 [INFO] test_normal: обработано 200/436
+18:48:16 [INFO] test_normal: обработано 210/436
+18:48:17 [INFO] test_normal: обработано 220/436
+18:48:19 [INFO] test_normal: обработано 230/436
+18:48:20 [INFO] test_normal: обработано 240/436
+18:48:22 [INFO] test_normal: обработано 250/436
+18:48:23 [INFO] test_normal: обработано 260/436
+18:48:25 [INFO] test_normal: обработано 270/436
+18:48:26 [INFO] test_normal: обработано 280/436
+18:48:28 [INFO] test_normal: обработано 290/436
+18:48:29 [INFO] test_normal: обработано 300/436
+18:48:31 [INFO] test_normal: обработано 310/436
+18:48:32 [INFO] test_normal: обработано 320/436
+18:48:34 [INFO] test_normal: обработано 330/436
+18:48:35 [INFO] test_normal: обработано 340/436
+18:48:37 [INFO] test_normal: обработано 350/436
+18:48:38 [INFO] test_normal: обработано 360/436
+18:48:40 [INFO] test_normal: обработано 370/436
+18:48:41 [INFO] test_normal: обработано 380/436
+18:48:43 [INFO] test_normal: обработано 390/436
+18:48:44 [INFO] test_normal: обработано 400/436
+18:48:45 [INFO] test_normal: обработано 410/436
+18:48:47 [INFO] test_normal: обработано 420/436
+18:48:48 [INFO] test_normal: обработано 430/436
+18:48:49 [INFO] test_normal: извлечено 436 фичей
+18:48:49 [INFO] Извлечение фичей для test_anomaly: 108 клипов
+18:48:51 [INFO] test_anomaly: обработано 10/108
+18:48:52 [INFO] test_anomaly: обработано 20/108
+18:48:54 [INFO] test_anomaly: обработано 30/108
+18:48:55 [INFO] test_anomaly: обработано 40/108
+18:48:57 [INFO] test_anomaly: обработано 50/108
+18:48:58 [INFO] test_anomaly: обработано 60/108
+18:49:00 [INFO] test_anomaly: обработано 70/108
+18:49:01 [INFO] test_anomaly: обработано 80/108
+18:49:03 [INFO] test_anomaly: обработано 90/108
+18:49:04 [INFO] test_anomaly: обработано 100/108
+18:49:05 [INFO] test_anomaly: извлечено 108 фичей
+18:49:05 [INFO] Вычисление статистики нормализации
+18:49:05 [INFO] Обучение модели
+18:49:05 [INFO] Запуск обучения...
+18:49:05 [INFO] Валидационные аномалии не найдены – метрики AUC/F1 не отслеживаются
