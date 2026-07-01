@@ -4,3 +4,4 @@ data
 features
 models
 detector/__pycache__
+logs_detector
