@@ -11,6 +11,7 @@ BASE_DIR = Path.cwd()
 LOG_DIR = BASE_DIR / "logs"
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
+# основная конфигурация
 CONFIG = {
     "seed": 42,
     "paths": {
